@@ -1,10 +1,10 @@
 # 原神 · 无名杀实体卡牌
 
-这里收录 108 张武将卡图，以及爱诺、赛诺、闲云的衍生卡牌和配套素材。
+这里用于存放 108 张武将卡图，以及爱诺、赛诺、闲云的衍生卡牌和配套素材。
 
 [下载全部卡牌（ZIP）](https://github.com/Xixingsiuuz/noname-genshin-pyhsicalCards/archive/refs/heads/main.zip) · [安装无名杀原神扩展](https://github.com/Xixingsiuuz/noname-genshin#安装与更新)
 
-武将卡图放在仓库根目录。点击下方文件名可查看单张原图。游戏运行无需下载本仓库。
+武将卡图放在仓库根目录。点击下方文件名可查看单张原图。游戏运行无需下载本仓库，如有与实际效果不一致之处以游戏结算为准。
 
 ## 衍生卡牌
 
